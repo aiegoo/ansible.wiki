@@ -4,7 +4,7 @@ On the Master server, there is just one command: server-update.
 
 server-update command takes one argument: a repository name.
 
-When you run server-update, it will look at a list of slave servers in /etc/server-update/slavelist.txt
+When you run server-update, it will look at a list of slave servers in [slave-list](##list).
 
 For every entry in that list, the server will send a GET request to the target address with a GET parameter which will be the repository name. For example:
 
@@ -85,4 +85,9 @@ git clone "https://github.com/aiegoo/$1.git" "$HOME/repos/$1"
 ## how to configure MASTER SLAVE setup
 [linuxtechlab](https://linuxtechlab.com/configuring-redis-master-slave-setup/)
 ---
+##list
+/etc/server-update/slavelist.txt
+> http://206.189.85.199:9999
 
+##repository variable
+> https://[username]:[password]@github.com/[username]"
