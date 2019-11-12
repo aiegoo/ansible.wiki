@@ -13,7 +13,7 @@ Welcome to the ansible wiki!
 > Web Server: should be connected to the git repo on ssh \
 > Github: each project has its webhook service registered under the repo's setting
 ---
-:checkered_flat: Example of gh-release
+:checkered_flag: Example of gh-release
 `“scripts”: {
   “release”: “node_modules/.bin/gh-release -t $VER -n $VER -c master -b init”
 }`
