@@ -1,4 +1,4 @@
-Master:
+### Master:
 
 On the Master server, there is just one command: server-update.
 
@@ -13,7 +13,7 @@ server-update hanuman
 That command will tell every slave server on the list to run an update on the hanuman repository.
 
 
-Slave:
+### Slave:
 
 Slave servers are configured to run a Flask application which sits idly until it receives a GET request.
 
@@ -23,7 +23,7 @@ To do that, a shell script named slave-activate exists on the slave server. It i
 
 When a GET request is received by the slave, it will pass the repo name as the parameter to slave-activate.
 
-For now, the only repository availabe is https://github.com/aiegoo/.
+For now, the only repository available is `https://github.com/aiegoo/`.
 
 An example of how this works:
 
@@ -59,5 +59,30 @@ Master server broadcasts a signal to all of the slaves that they should update f
 Slaves receive the signal, remove the existing repository under that name and cloning into it again, thus updating it.
 
 
+### /usr/bin/ on master
 
+`
+#!/usr/bin/bash
+
+conf_file="/etc/server-update/slavelist.txt"
+
+while IFS= read -r line
+do
+        echo "Updating slave on $line";
+        curl "$line/get/?repo=$1"
+
+done < "$conf_file"
+`
+### /bin/ on slave
+`
+#!/bin/bash/
+rm -rf "$HOME/repos/$1"
+git clone "https://github.com/aiegoo/$1.git" "$HOME/repos/$1"
+`
+
+---
+>
+## how to configure MASTER SLAVE setup
+[linuxtechlab](https://linuxtechlab.com/configuring-redis-master-slave-setup/)
+---
 
