@@ -5,7 +5,7 @@
     - [Slave:](#slave)
     - [An example of how this works:](#an-example-of-how-this-works)
     - [source codes from the master and slave servers](#source-codes-from-the-master-and-slave-servers)
-    - [Nutshell: \](#nutshell)
+    - [Nutshell:](#nutshell)
     - [/usr/bin/ on master](#usrbin-on-master)
     - [/bin/ on slave](#bin-on-slave)
     - [/slave/](#slave)
@@ -71,7 +71,7 @@ python3 slave.py /root/repos/hanuman/index.html
 This command will both listen for incoming GET requests from the Master server for updates AND it will serve a web page of your choice. Be warned that the slave is on an experimental Flask server and should not be used for production.
 
 
-### Nutshell: \
+### Nutshell: 
 :100: 
 Master server broadcasts a signal to all of the slaves that they should update from a github repository using the command server-update.
 
