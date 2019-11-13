@@ -81,7 +81,8 @@ git clone "https://github.com/aiegoo/$1.git" "$HOME/repos/$1"
 `
 
 ### /slave/
-[file link](https://github.com/aiegoo/ansible/blob/ansible/slave.py)
+[file link](https://github.com/aiegoo/ansible/blob/ansible/slave.py) 
+\
 `
 app = Flask(__name__)
 
