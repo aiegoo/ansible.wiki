@@ -53,7 +53,7 @@ This command will both listen for incoming GET requests from the Master server f
 
 
 Nutshell:
-
+:100: 
 Master server broadcasts a signal to all of the slaves that they should update from a github repository using the command server-update.
 
 Slaves receive the signal, remove the existing repository under that name and cloning into it again, thus updating it.
