@@ -79,7 +79,7 @@ Slaves receive the signal, remove the existing repository under that name and cl
 
 ### /usr/bin/ on master
 
-`
+```bash
 #!/usr/bin/bash
 
 conf_file="/etc/server-update/slavelist.txt"
@@ -90,13 +90,13 @@ do
         curl "$line/get/?repo=$1"
 
 done < "$conf_file"
-`
+```
 ### /bin/ on slave
-`
+```bash
 #!/bin/bash/
 rm -rf "$HOME/repos/$1"
 git clone "https://github.com/aiegoo/$1.git" "$HOME/repos/$1"
-`
+```
 
 ### /slave/
 [file link](https://github.com/aiegoo/ansible/blob/ansible/slave.py) \
