@@ -1,4 +1,4 @@
-# webhook eulogy  [code in](https://github.com/jhb563/GithubServer) this repo
+# webhook eulogy  [code in](https://github.com/jhb563/GithubServer) this repo or [this](https://linuxize.com/post/how-to-setup-a-git-server/)
 
 ### data type of github request
 1. pull request
