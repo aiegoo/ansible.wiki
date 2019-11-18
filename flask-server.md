@@ -137,3 +137,41 @@ app.run(host='0.0.0.0', debug=False, port=9999)
 
 ##repository variable
 > https://[username]:[password]@github.com/[username]"
+
+##/git/repo/hooks/post-receive
+```
+#!/bin/bash
+rm -rf /srv/web/*
+git archive master | tar -x -C /srv/web
+```
+
+```
+chmod +x /git/repo/hooks/post-receive
+```
+
+##update options
+1. replace
+```
+#!/bin/bash
+STAGING=`mktemp -d`
+git archive master | tar -x -C $STAGING
+rm -rf /srv/web
+mv $STAGING /srv/web
+```
+2. swap instead of delete
+```
+#!/bin/bash
+STAGING=`mktemp -d`
+SWAP=`mktemp -d`
+git archive master | tar -x -C $STAGING
+mv /srv/web $SWAP
+mv $STAGING /srv/web
+rm -rf $SWAP
+```
+3. syn or rsync
+```
+#!/bin/bash
+STAGING=`mktemp -d`
+git archive master | tar -x -C $STAGING
+rsync -a --delete --remove-source-files $STAGING /srv/web
+```
