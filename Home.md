@@ -85,7 +85,7 @@ VER=$1 npm run www:webhook
 
 ### based on the following repo
 [returnvalues](https://github.com/returnvalues/webhook-public)
-##git-flow
+##git-flow (below is the process outside this project; plz refer to this process how a trigger might be used.)
 [git flow commands][1]
 ![gitflow](https://user-images.githubusercontent.com/56853822/68566802-b8cae200-049a-11ea-930b-127a8e8373f3.png)
 
