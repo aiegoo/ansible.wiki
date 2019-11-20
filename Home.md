@@ -29,7 +29,37 @@ Welcome to the ansible wiki!
   -- either hard coded in the file or enter the passwd here
 4. Which events would you like to trigger the webhook?
   -- Branch or tag creation / releases / deploy
+---
+![image](https://user-images.githubusercontent.com/42961200/69247380-aadd3580-0bed-11ea-80fa-8f68e485d663.png)
+---
+> ~/repos/webhook
+```
+from flask import Flask, request
+import json
 
+app = Flask(__name__)
+
+@app.route('/payload',methods=['POST'])
+#@app.route('/',methods=['GET'])
+def foo():
+   #data = json.loads(request.data)
+   #print (data)
+   return "OK"
+
+if __name__ == '__main__':
+   app.run(host='0.0.0.0', port=8000)
+```
+
+> nohup.out
+```
+ * Serving Flask app "git_hook" (lazy loading)
+ * Environment: production
+   WARNING: This is a development server. Do not use it in a production deployment.
+   Use a production WSGI server instead.
+ * Debug mode: off
+ * Running on http://0.0.0.0:8000/ (Press CTRL+C to quit)
+157.42.118.117 - - [20/Nov/2019 13:01:59] "POST /payload HTTP/1.1" 200 -
+```
 ## webhook service creation
 > index.js (webhook service application)
   [webhook index.js](https://github.com/aiegoo/ansible/blob/ansible/index.js)
