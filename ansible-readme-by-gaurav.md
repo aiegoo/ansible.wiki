@@ -29,3 +29,11 @@ ip_addr ansible_connection=ssh ansible_user=user ansible_ssh_private_key_file=/h
 # Run
 Make sure the file server-update-ansible is executable
 Then simply ./server-update-ansible <repo-name>
+
+### prerequisite
+$ sudo apt update
+$ sudo apt install software-properties-common
+$ sudo apt-add-repository --yes --update ppa:ansible/ansible
+$ sudo apt install ansible
+
+On the link for ansible installation these are the instructions for Ubuntu, and for other OSes is also available on the link - https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html
