@@ -2,7 +2,7 @@
 
 > This a step by step tutorial, teaching you how to leverage git to deploy your website to your remote server. It will 
 guide you through each and every step. Familiarity with Git and the Linux Shell are a plus, but not mandatory.
-
+---
 >THE WORK
 1. Login to server
 
@@ -15,6 +15,7 @@ ssh your_user@server_ip_address
     replace your_user with the actual username. By default, the username is the same as the host machine, unless you specify a different agent.
 
 Insert your password, and voilà… you are now logged to your server.
+---
 2. Installing GIT
 
 To install git on your server, copy the following commands one at a time into the terminal and hit Return. If prompted, insert your password.
@@ -23,6 +24,7 @@ To install git on your server, copy the following commands one at a time into th
 sudo apt-get update
 sudo apt-get install git
 ```
+---
 3. Create a folder for your code to go into
 
 The source code to your website needs to be put somewhere. By convention, code goes inside the /var/www directory. Navigate there using:
@@ -34,6 +36,8 @@ Now, create a new folder to put the source code. For this tutorial, it will be c
 mkdir website_folder
 
 Now, the full path to where you will put your source code is /var/www/website_folder/. It is important to remember this path because you will need it when setting up your git repository.
+\
+---
 4. Initialise a git repository on your server
 
 The git repository needs a folder to host it. A good practice is to call that folder website_name.git. Inside of /var, create a folder called repo, which will contain your git repositories. One of which will be website.git. To do so, run the following command:
@@ -47,6 +51,8 @@ cd /var/repo/website.git/
 git init --bare
 ```
 Voilà… now you have a bare repository for sharing.
+\
+---
 5. Create Hook
 
     A Hook is a program you can place in a hooks directory to trigger actions at certain points in git’s execution.
@@ -71,6 +77,7 @@ git --work-tree=path_to_website_folder --git-dir=path_to_git_directory checkout 
 You can follow that script with any other commands of your choice, like restarting the server for instance.
 
 Quit the editor using ctrl+x, and make sure to save the file as post-receive.
+---
 6. Make the script executable
 
 In order for the operating system to execute the script, the latter needs to have executable permissions. To do so run the following command:
@@ -78,7 +85,7 @@ In order for the operating system to execute the script, the latter needs to hav
 ```
 chmod +x post-receive
 ```
-
+~~~
 The work on your server is done. You can now logout by simply running logout and hitting Return
 7. Push local code to the server
 
