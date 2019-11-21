@@ -1,11 +1,11 @@
-# How to Automatically Deploy from GitHub to Server using Webhook [a way to the production server]
-
-:1234: spinning head after all the days and nights.. finally. <br>
+# [a way to the production server]
+### How to Automatically Deploy from GitHub to Server using Webhook 
+:1234: spinning head after all days and nights.. finally here's a couple solution. <br>
 :checkered_flag: How to deploy my code to the production server??? :last_quarter_moon_with_face:
 
 ⚠️ be a root or else you should be an expert in everything you do afterward.
 
-1. copy a ssh uri
+1. copy a ssh uri for your github repo
 2. ```sudo apt update -y && sudo apt upgrade -y```
 3. Go Programming Language a prerequisite for installing Webhook
 ```
@@ -14,8 +14,8 @@ sudo tar -C /usr/local -xzf go1.11.4.linux-amd64.tar.gz
 export PATH=$PATH:/usr/local/go/bin
 ```
 4. go get github.com/adnanh/webhook
-> this will create the following; ~/go/bin/webhook
-5. directory structure
+> this will create the following path and directory; ~/go/bin/webhook
+5. directory structure of 
 ```
 mkdir ~/webhooks
 mkdir ~/webhooks/your repo name
@@ -23,7 +23,7 @@ touch ~/webhooks/hooks.json
 touch ~/webhooks/repo anme/deploy.sh
 chmod +x ~/webhooks/repo name/deploy.sh
 ```
-6. hooks.json where config and routing to hold
+6. hooks.json where configuration and routing data are to be held
 ```
 [{
     "id": "your repo name",
