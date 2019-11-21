@@ -1,4 +1,4 @@
-# How to Automatically Deploy from GitHub to Server using Webhook [a way to the production server][1]
+# How to Automatically Deploy from GitHub to Server using Webhook [a way to the production server]
 
 :1234: spinning head after all the days and nights.. finally. <br>
 :checkered_flag: How to deploy my code to the production server??? :last_quarter_moon_with_face:
