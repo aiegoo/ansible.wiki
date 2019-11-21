@@ -55,6 +55,24 @@ chmod +x ~/webhooks/repo name/deploy.sh
 git fetch --all
 git checkout --force "origin/master"
 ```
+> git_hook.py
+```python
+from flask import Flask, request
+import json
+
+app = Flask(__name__)
+
+@app.route('/payload',methods=['POST'])
+#@app.route('/',methods=['GET'])
+def foo():
+   #data = json.loads(request.data)
+   #print (data)
+   return "OK"
+
+if __name__ == '__main__':
+   app.run(host='0.0.0.0', port=8000)
+```
+
 
 8. fire up webhook   :100: Hooked on github
 ```
@@ -81,3 +99,6 @@ git remote add origin git@github.com:githubid/repo.git
 - not making deploy.sh an executable file
 - accepting the SSH connection the first time GitHub and the server interact
 - using the wrong shebang in the bash script
+
+### AWS server
+-- keep the ssh configuration close to what I created in the issues... check it out.. :important:
