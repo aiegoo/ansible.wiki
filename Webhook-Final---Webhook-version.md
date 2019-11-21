@@ -8,7 +8,7 @@
 1. copy a ssh uri
 2. ```sudo apt update -y && sudo apt upgrade -y```
 3. Go Programming Language a prerequisite for installing Webhook
-- ```
+```
 wget https://dl.google.com/go/go1.11.4.linux-amd64.tar.gz 
 sudo tar -C /usr/local -xzf go1.11.4.linux-amd64.tar.gz
 export PATH=$PATH:/usr/local/go/bin
@@ -43,9 +43,9 @@ chmod +x ~/webhooks/repo name/deploy.sh
 }]
 ```
 > - id: the unique name that will be used in the endpoint URL
- - execute-command: the script to execute when the endpoint is invoked
- - command-working-directory: the directory to be in when execute-command is run
- - trigger-rule: an optional property that we’ll use to secure the endpoint via secret passphrase
+> - execute-command: the script to execute when the endpoint is invoked
+> - command-working-directory: the directory to be in when execute-command is run
+> - trigger-rule: an optional property that we’ll use to secure the endpoint via secret passphrase
 :baby_symbol: use the absolute path -- i figured this the hard way.
 
 7. deploy.sh command to update from the github  :hammer: Mr. LEE JungHO..  i got this!!!
