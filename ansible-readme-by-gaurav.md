@@ -51,7 +51,7 @@ We need to configure three kinds of machines -
 
 ## 1.1 Architecture
 This is the architecture diagram which will be used for reference.
-![Architecture](Architecture.jpg?raw=true "Architecture")(https://raw.githubusercontent.com/aiegoo/ansible/ansible_deploy/Architecture.jpg?token=AKHYSMH7WVIUOVRIB2H34FS54EJC4)
+![Architecture](https://raw.githubusercontent.com/aiegoo/ansible/ansible_deploy/Architecture.jpg?token=AKHYSMH7WVIUOVRIB2H34FS54EJC4)
 
 # 2. Configuring Master Server (M)
 On the Master Server, four things need to be set up which are -
