@@ -2,7 +2,7 @@
 Follow this - https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html 
 
 # Configure
-See config variables in the file playbooks/roles/git_update/defaults/main.yml
+1️⃣ See config variables in the file playbooks/roles/git_update/defaults/main.yml
 
 GITHUB_BASE_URL
 This is the base URL for the repo. For repos hosted on github.com, this will be 'https://github.com'.
@@ -20,7 +20,7 @@ Default branch to clone
 GITHUB_DEFAULT_BRANCH
 Branch of the repo to be cloned
 
-Next, configure the list of servers in ^[playbooks/inventory.ini]:100:
+:two:Next, configure the list of servers in ^[playbooks/inventory.ini]:100:
 Comment out the [localhost] and add each new server in a new block, e.g.,
 
 [vm1]
@@ -28,7 +28,7 @@ ip_addr ansible_connection=ssh ansible_user=user ansible_ssh_private_key_file=/h
 
 # Run
 Make sure the file server-update-ansible is executable
-Then simply ^[./server-update-ansible <repo-name>]:100:
+:three:Then simply ^[./server-update-ansible <repo-name>]:100:
 
 ### prerequisite
 $ sudo apt update
