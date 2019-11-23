@@ -2,7 +2,7 @@
 Follow this - https://docs.ansible.com/ansible/latest/installation_guide/intro_installation.html 
 
 # Configure
-1️⃣ See config variables in the file playbooks/roles/git_update/defaults/main.yml
+:one: See config variables in the file playbooks/roles/git_update/defaults/main.yml
 
 GITHUB_BASE_URL
 This is the base URL for the repo. For repos hosted on github.com, this will be 'https://github.com'.
