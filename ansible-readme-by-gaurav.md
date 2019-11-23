@@ -20,7 +20,7 @@ Default branch to clone
 GITHUB_DEFAULT_BRANCH
 Branch of the repo to be cloned
 
-Next, configure the list of servers in playbooks/inventory.ini
+Next, configure the list of servers in ^[playbooks/inventory.ini]:100:
 Comment out the [localhost] and add each new server in a new block, e.g.,
 
 [vm1]
@@ -28,7 +28,7 @@ ip_addr ansible_connection=ssh ansible_user=user ansible_ssh_private_key_file=/h
 
 # Run
 Make sure the file server-update-ansible is executable
-Then simply ./server-update-ansible <repo-name>
+Then simply ^[./server-update-ansible <repo-name>]:100:
 
 ### prerequisite
 $ sudo apt update
@@ -97,7 +97,7 @@ Path where the repo should be cloned in the target server.
 Branch of the repo to be cloned. By default this is 'master'
 
 ##### 2.2.3.5 List your deployment servers (X, Y, Z, etc.)
-Next, configure the list of servers in playbooks/inventory.ini
+Next, configure the list of servers in ^[playbooks/inventory.ini]:100:
 Comment out the [localhost] part and add each new server in a new block, e.g.,
 
     [X]
@@ -128,7 +128,7 @@ Basically this boils down to running two commands -
 ```
 ### 2.4 Configuring the post-receive hook
 On this bare repo (G) we need to configure the post-receive hook so that it runs ansible when something is pushed to it.
-The 'post-receive' hook file is provided in this repository. Copy it to the hooks folder inside your bare git repository. Make sure it is executable by running
+^[The 'post-receive' hook file is provided in this repository. Copy it to the hooks folder inside your bare git repository.]:100: Make sure it is executable by running
 `chmod +x post-receive`
 
 # 3. Configuring the deployment servers
