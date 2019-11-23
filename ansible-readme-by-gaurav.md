@@ -73,7 +73,7 @@ For installing Ansible on (M) follow the steps given [here](https://docs.ansible
 ### 2.2.2 Clone this repository
 This repository contains the code for ansible playbooks in the branch develop-ansible. Clone it and checkout the branch develop-ansible.
 The expected path where this repository should be cloned on the master server is `/root/`
-So, after cloning, the contents of this repository should be inside `/root/ansible/` folder.
+So, after cloning, the contents of this repository should be inside `/root/ansible/` :100: folder.
 
 ### 2.2.3 Configure the necessary variables
 In the cloned repository, see config variables in the file ^[playbooks/roles/git_update/defaults/main.yml]:100:
