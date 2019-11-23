@@ -76,7 +76,7 @@ The expected path where this repository should be cloned on the master server is
 So, after cloning, the contents of this repository should be inside `/root/ansible/` folder.
 
 ### 2.2.3 Configure the necessary variables
-In the cloned repository, see config variables in the file playbooks/roles/git_update/defaults/main.yml
+In the cloned repository, see config variables in the file ^[playbooks/roles/git_update/defaults/main.yml]
 
 ##### 2.2.3.1 GITHUB_BASE_URL
 This is the base URL for the repo you're trying to set up. For repos hosted on github.com, this will be 'https://github.com'.
