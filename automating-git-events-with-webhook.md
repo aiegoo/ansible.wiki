@@ -1,3 +1,26 @@
+# Webhook actions scripts from bare repo to hooks setup
+> bash_profile to get the secret_key
+```
+# .bash_profile
+
+# Get the aliases and functions
+if [ -f ~/.bashrc ]; then
+        . ~/.bashrc
+fi
+
+# User specific environment and startup programs
+
+PATH=$PATH:$HOME/bin
+
+export PATH
+
+WEBHOOK_SECRET_KEY='Github_secret123#'
+export WEBHOOK_SECRET_KEY
+```
+
+---
+---
+> below is the closest I can recreate to the situation I have at work.
 <article>
 <header>
 <h1>Using Git to manage a web site</h1>
