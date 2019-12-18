@@ -5,6 +5,11 @@
   <details open>
   <summary>
   Reference source
+  <br> idea 시작
+  <br> 여러 idea의 출현 
+  <br> 충돌과 연결
+  <br> 한줄 concept의 시작
+  
   </summary>
   <ul>
   <a href="readme.md">[from others]</a>
@@ -30,4 +35,6 @@
     <li> [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   </details>
   </ul>
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+  <ul>
+    <li><a href="https://github.com/aiegoo/ansible/wiki/">[future roadmap]</a></li>
+  </ul>
