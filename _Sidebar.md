@@ -8,7 +8,7 @@
   </summary>
   <ul>
   <a href="readme.md">[from others]</a>
-    <li> <a href="https://github.com/aiegoo/resume/wiki/Ansible-async-and-parallel">Ansible parallel</a>
+    <li> <a href="https://github.com/aiegoo/ansible/wiki/Ansible-async-and-parallel">Ansible parallel</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/2_python_install">2 python install</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/3_anaconda">3 ananconda</a>
     <li> <a href="https://github.com/aiegoo/resume/wiki/4_virtenv"> 4 virtual environment</a>
