@@ -1,6 +1,6 @@
-  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [jupyter](https://github.com/aiegoo/resume/wiki/jupyter_cheatsheet),[pyresume](pyresume.tonyleekorea.com/)
+  [Home](https://github.com/aiegoo/resume/wiki/Home) [by tonyleekorea](https://pf1.36io.co) [jupyter](https://github.com/aiegoo/resume/wiki/jupyter_cheatsheet),[pyresume](http://pyresume.tonyleekorea.com/)
   
-  <p align="center"><img src="conceptlogo.svg" style="width: 40%; max-width: 50%;"></p>
+  <p align="center"><img src="./conceptlogo.svg" style="width: 40%; max-width: 50%;"></p>
 
   <details open>
   <summary>
