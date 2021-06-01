@@ -1,3 +1,6 @@
+### links and materials shared in the chat;
+[ansible ref article](https://medium.com/@rossbulat/ansible-automating-app-build-and-deployment-from-a-github-repository-7d613985f686)
+
 07 NOV 2019 · 8:09 AM
 linux migration
 Tony L. created a milestone
