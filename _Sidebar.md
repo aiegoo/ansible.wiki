@@ -29,8 +29,8 @@
   Day 2 6 lectures
   </summary>
   <ul>
-  [Day 2](day2/readme.md)
-    <li> [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+  [Start here](ansible_deploy-readme.md)
+    <li> [bare to hook](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     <li> <a href="https://github.com/aiegoo/resume/wiki/1_function_global_local"> 2 function global local
     <li> [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   </details>
